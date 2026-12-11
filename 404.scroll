@@ -1,10 +1,17 @@
-import settings.scroll
-metaTags
-gazetteTheme
-gazetteHeader
+settings.scroll
+buildHtml
+editBaseUrl https://github.com/breck7/longbeach.pub/blob/main
 permalink 404.html
 title Page not found
-startColumns 1
+
+metaTags
+theme gazette
+style.scroll
+homeButton
+editButton
+leftRightButtons
+printTitle
+thinColumns 1
 
 # Sorry, the url you requested was not found.
 
@@ -19,4 +26,8 @@ code
                        __/ |
                       |___/                                 
 
-gazetteFooter
+endColumns
+center
+emailButton
+editButton
+scrollVersionLink

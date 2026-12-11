@@ -1,4 +1,8 @@
 date 1-21-2023
+replaceJs TODAY_NAME this.root.dayjs(this.root.get("date")).format(`dddd`)
+replaceJs TODAYS_DATE this.root.dayjs(this.root.get("date")).format(`M-D`)
+replaceJs YESTERDAYS_DATE this.root.dayjs(this.root.get("date")).subtract(1, "day").format(`M-D`)
+replaceJs MONTH_DAY this.root.dayjs(this.root.get("date")).format(`MMMM D`)
 import header.scroll
 
 ## Photo of the day
@@ -25,7 +29,7 @@ comment ## Love
 
 ## Restaurants
 * Yelp lists 1 Brazilian Restaurant in Long Beach: Green Field Churrascaria
- https://www.yelp.com/search?cflt=brazilian&find_loc=Long+Beach%2C+CA Brazilian Restaurants
+ https://www.yelp.com/search?cflt=brazilian&find_loc=Long+Beach%2C+CA Brazilian Restaurant
  http://www.greenfieldlongbeach.com/ Green Field Churrascaria
 
 ## Mayor's Office - @longbeachmayor @LongBeachCity

@@ -1,7 +1,11 @@
 importOnly
+buildHtml
 import ../settings.scroll
-homeLink ../index.html
-import ../style.scroll
+editBaseUrl https://github.com/breck7/longbeach.pub/blob/main/stories
+
 metaTags
-gazetteTheme
-gazetteHeader
+theme gazette
+homeButton ../index.html
+editButton
+leftRightButtons
+import ../style.scroll

@@ -1,0 +1,20 @@
+// 2023 daily editions
+
+../settings.scroll
+permalink index.html
+buildHtml
+editBaseUrl https://github.com/breck7/longbeach.pub/blob/main/2023
+title The Long Beach Pub - 2023
+
+metaTags
+theme gazette
+../style.scroll
+homeButton ../index.html
+editButton
+leftRightButtons
+printTitle
+printSnippets ./index
+center
+emailButton
+editButton
+scrollVersionLink

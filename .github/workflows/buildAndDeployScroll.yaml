@@ -9,15 +9,20 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout 🛎️
-        uses: actions/checkout@v2.3.1
-      - name: Install and Build
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Install Scroll
+        run: npm install -g https://github.com/breck7/scroll/archive/refs/heads/main.tar.gz
+      - name: Build
         run: |
-          npm install -g scroll-cli
-          scroll list | scroll build
+          npm run build
           # Uncomment the line below if you are ignoring *.html files in your gitignore file
           rm .gitignore
       - name: Deploy 🚀
-        uses: JamesIves/github-pages-deploy-action@4.1.4
+        uses: JamesIves/github-pages-deploy-action@v4
         with:
           branch: scroll-output # The branch the action should deploy to.
           folder: .

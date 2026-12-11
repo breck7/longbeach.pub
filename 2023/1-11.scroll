@@ -1,16 +1,23 @@
 date 1-11-2023
+replaceJs TODAY_NAME this.root.dayjs(this.root.get("date")).format(`dddd`)
+replaceJs TODAYS_DATE this.root.dayjs(this.root.get("date")).format(`M-D`)
+replaceJs YESTERDAYS_DATE this.root.dayjs(this.root.get("date")).subtract(1, "day").format(`M-D`)
+replaceJs MONTH_DAY this.root.dayjs(this.root.get("date")).format(`MMMM D`)
 import header.scroll
 
 ## Table of the day
 * A list of newspapers serving Long Beach residents:
-pipeTable
- Name|NameLink|Twitter|TwitterLink
- Long Beach Press-Telegram|https://www.presstelegram.com/|@presstelegram|https://www.presstelegram.com/
- Long Beach Post|https://lbpost.com/|@LongBeachPost|https://twitter.com/LongBeachPost
- Long Beach Business Journal|https://lbbusinessjournal.com/|@LBBizJourn|https://twitter.com/LBBizJourn
- Signal Tribunue|https://sigtrib.com/|@SignalTribune|https://twitter.com/SignalTribune
- The Grunion Gazette|https://www.presstelegram.com/the-grunion/|@gruniongazette|https://twitter.com/gruniongazette
- Beachcomber|https://beachcomber.news/|@lbcomber|https://twitter.com/lbcomber
+datatable
+ delimiter |
+ printTable
+ data
+  Name|NameLink|Twitter|TwitterLink
+  Long Beach Press-Telegram|https://www.presstelegram.com/|@presstelegram|https://www.presstelegram.com/
+  Long Beach Post|https://lbpost.com/|@LongBeachPost|https://twitter.com/LongBeachPost
+  Long Beach Business Journal|https://lbbusinessjournal.com/|@LBBizJourn|https://twitter.com/LBBizJourn
+  Signal Tribunue|https://sigtrib.com/|@SignalTribune|https://twitter.com/SignalTribune
+  The Grunion Gazette|https://www.presstelegram.com/the-grunion/|@gruniongazette|https://twitter.com/gruniongazette
+  Beachcomber|https://beachcomber.news/|@lbcomber|https://twitter.com/lbcomber
 
 endSnippet
 

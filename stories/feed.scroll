@@ -1,5 +1,6 @@
 import ../settings.scroll
+buildRss
 title The Long Beach Pub
  hidden
 permalink feed.xml
-printFeed index
+printFeed ./index
