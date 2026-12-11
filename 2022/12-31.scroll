@@ -1,20 +1,24 @@
 import ../settings.scroll
-
-metaTags
-gazetteTheme
-import ../style.scroll
-gazetteHeader
-
+buildHtml
+editBaseUrl https://github.com/breck7/longbeach.pub/blob/main/2022
 title The Long Beach Pub - Saturday, December 31st, 2022
 replace TODAYS_DATE 12-31
 
 date TODAYS_DATE-2022
-groups daily index
+tags daily index
+
+metaTags
+theme gazette
+import ../style.scroll
+homeButton
+editButton
+leftRightButtons
+printTitle
 
 * <div class="tagLine"> _The print-at-home daily newspaper for residents of Long Beach, California. <span class="doNotPrint">PDF version.</span>_ </div>
  link pdfs/TODAYS_DATE.pdf PDF version
 
-startColumns 4
+thinColumns 4
 
 ## Map of the Day
 image photos/cityCouncilMap.jpg
@@ -109,7 +113,12 @@ endSnippet
 
 ## Have a great Saturday!
 
-author https://github.com/breck7 Breck Yunits - Editor
+authors Breck Yunits - Editor
+ https://github.com/breck7 Breck Yunits - Editor
+printAuthors
 
 endColumns
-gazetteFooter
+center
+emailButton
+editButton
+scrollVersionLink

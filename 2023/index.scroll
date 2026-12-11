@@ -1,8 +1,0 @@
-import ../settings.scroll
-homeLink ../index.html
-metaTags
-gazetteTheme
-gazetteHeader
-title The Long Beach Pub - 2023
-snippets index
-gazetteFooter

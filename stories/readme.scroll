@@ -1,0 +1,12 @@
+// All stories go in this folder
+
+header.scroll
+permalink index.html
+
+title The Long Beach Pub - Stories
+printTitle
+printSnippets ./index
+center
+emailButton
+editButton
+scrollVersionLink

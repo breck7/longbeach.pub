@@ -1,0 +1,30 @@
+// Aloha humans!
+ This is the source code to the Long Beach pub.
+ Its a new paper that started before AI.
+ And will continue sporadically for a long time.
+ To serve the people of Long Beach.
+ A hui hou!
+ Breck Yunits
+
+settings.scroll
+
+permalink index.html
+buildHtml
+editBaseUrl https://github.com/breck7/longbeach.pub/blob/main
+title The Long Beach Pub
+
+metaTags
+theme gazette
+style.scroll
+
+homeButton
+editButton
+leftRightButtons
+
+printTitle
+printSnippets 2023/index stories/index 2022/index
+
+center
+emailButton
+editButton
+scrollVersionLink

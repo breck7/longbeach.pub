@@ -1,6 +1,13 @@
 importOnly
+buildHtml
 import ../settings.scroll
-homeLink ../index.html
+editBaseUrl https://github.com/breck7/longbeach.pub/blob/main/2022
+
+metaTags
+theme gazette
+homeButton ../index.html
+editButton
+leftRightButtons
 css
  a {
    text-decoration: none;
@@ -13,7 +20,3 @@ css
    text-align: center;
    margin-bottom: 10px;
  }
-
-metaTags
-gazetteTheme
-gazetteHeader

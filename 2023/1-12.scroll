@@ -1,4 +1,8 @@
 date 1-12-2023
+replaceJs TODAY_NAME this.root.dayjs(this.root.get("date")).format(`dddd`)
+replaceJs TODAYS_DATE this.root.dayjs(this.root.get("date")).format(`M-D`)
+replaceJs YESTERDAYS_DATE this.root.dayjs(this.root.get("date")).subtract(1, "day").format(`M-D`)
+replaceJs MONTH_DAY this.root.dayjs(this.root.get("date")).format(`MMMM D`)
 import header.scroll
 
 ## Chart of the day

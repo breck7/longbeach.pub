@@ -8,3 +8,6 @@ css
    text-align: center;
    margin-bottom: 10px;
  }
+ html body {
+   padding-top: 2.5rem;
+ }

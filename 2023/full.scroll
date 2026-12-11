@@ -1,7 +1,17 @@
 import ../settings.scroll
-metaTags
-gazetteTheme
-gazetteHeader
+buildHtml
+editBaseUrl https://github.com/breck7/longbeach.pub/blob/main/2023
 title The Long Beach Pub - 2023
-fullSnippets index
-gazetteFooter
+
+metaTags
+theme gazette
+import ../style.scroll
+homeButton
+editButton
+leftRightButtons
+printTitle
+printFullSnippets ./index
+center
+emailButton
+editButton
+scrollVersionLink
