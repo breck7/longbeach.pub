@@ -3,7 +3,7 @@
   "description": "The Long Beach Pub is a public domain newspaper serving the people of Long Beach, CA",
   "scripts": {
     "test": "scroll list | scroll test",
-    "build": "(scroll list | grep -vxF \"$PWD\"; echo \"$PWD\") | scroll build",
+    "build": "printf '2022\\n2023\\nstories\\n.\\n' | scroll build",
     "open": "open index.html"
   },
   "repository": {
